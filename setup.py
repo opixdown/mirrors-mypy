@@ -8,3 +8,4 @@ setup(
     version='0.0.0',
     install_requires=['mypy==1.19.1'],
 )
+hello
